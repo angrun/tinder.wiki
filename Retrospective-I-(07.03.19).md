@@ -9,7 +9,7 @@
 
 * Nothing to stop, everything in action - Anja
 * Design - Marina
-* Fixing - katarina
+* Fixing - Katarina
 
 ## Start doing:
 
