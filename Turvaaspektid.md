@@ -13,9 +13,11 @@ Selle vastu aitab võidelda jdbcTemplate (täpsemalt preparedStatement). Meie pr
 
 2) ### MIDA TEGIME?
 Kui tegu on kasutaja andmetega, on tähtis, et need ei saaks kasutada, muuta erinevates origin'is. Proovime teha päringut veebilehest, mis on URL http://localhost:8099/#/login.
+
 <img width="1408" alt="Screenshot 2019-03-22 at 08 04 40" src="https://user-images.githubusercontent.com/47411907/54803748-72114900-4c79-11e9-878a-5bd808bfd061.png">
 
 Proovime sisse logida.
+
 <img width="1129" alt="Screenshot 2019-03-22 at 08 05 54" src="https://user-images.githubusercontent.com/47411907/54803755-763d6680-4c79-11e9-9020-561272488c00.png">
 
 On näha, et päringu staatus kood on 403 ehk forbidden, mis tähendab seda, et sellisest origin'ist on võimatu teha päringut. 
@@ -52,5 +54,6 @@ Saime tokenid, mida on vaja tulevikus kasutada.
 On näha, et päring õnnestanud, sellega JWT töötab.
 
 Lisaks, meie rakendus vaatab, kas klient on sisse loginud ja kui ei, siis ei lase kasutajat edasi lehele /profile jne.
+
 <img width="398" alt="Screenshot 2019-03-22 at 08 32 26" src="https://user-images.githubusercontent.com/47411907/54804801-7dff0a00-4c7d-11e9-8130-e29e4cdc3ecd.png">
 
