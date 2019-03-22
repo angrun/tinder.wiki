@@ -42,7 +42,6 @@ Rakendus kasutab JWT(Json Web Token). See tähendab seda, et kui klient logib si
 <img width="590" alt="Screenshot 2019-03-22 at 08 31 59" src="https://user-images.githubusercontent.com/47411907/54804695-18128280-4c7d-11e9-8429-c3e49c483725.png">
 
 Proovime nüüd sisse logida ja kuvada andmeid.
-<img width="1379" alt="Screenshot 2019-03-22 at 08 21 20" src="https://user-images.githubusercontent.com/47411907/54804281-85251880-4c7b-11e9-88b4-e9a1362a30d8.png">
 <img width="529" alt="Screenshot 2019-03-22 at 08 26 47" src="https://user-images.githubusercontent.com/47411907/54804500-61ae9d80-4c7c-11e9-956b-9b8d3c74da0d.png">
 
 Saime tokenid, mida on vaja tulevikus kasutada.
