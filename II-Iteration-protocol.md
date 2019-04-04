@@ -1,4 +1,3 @@
-visual: [presentation](https://docs.google.com/presentation/d/11Go2Ihh4Sc_IhWVf6EfjkvCJQJQQR65FSnsgCfsZpmc/edit?usp=sharing)
 
 ## Progress:
 
