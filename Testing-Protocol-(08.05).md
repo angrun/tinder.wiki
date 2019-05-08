@@ -33,8 +33,9 @@ Kasutajate arvates need võiksid olla:
 * Ilus, ei tekita ebameeldivaid tundeid, mõnus kasutada
 * Rakenduses on lihtne navigeerida.
 
-### Kasutaja keskmine hinnang rakendusele 
+### Kasutaja keskmine hinnang rakendusele: **9,75**
 
+![Screenshot 2019-05-08 at 22 11 12](https://user-images.githubusercontent.com/36757639/57401398-3bb66b80-71de-11e9-86fc-dc05130dd461.png)
 
 
 
